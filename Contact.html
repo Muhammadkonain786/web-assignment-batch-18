@@ -5,8 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact info</title>
 </head>
+<style>
+  body{background-color: lightblue;}
+  .head{text-align: center;
+    font-size: 60px;       /* fixed size */
+    color: green;
+}
+.container {
+  background-color: peachpuff;
+  width: 400px;             /* box ki width kam kar di */
+  margin: 50px auto;        /* center me lane ke liye */
+  padding: 20px;            /* andar ka gap */
+  border-radius: 20px;      /* corner gol */
+}
+
+</style>
 <body>
-      <h1><strong><em>iStore Pakistan</em></strong></h1>
+      <h1 class="head"><strong><em>iStore Pakistan</em></strong></h1>
 <table width="1500">
 <tr>
 <td align="center"><a href="./index.html">Home</a></td>
@@ -19,6 +34,7 @@
 <h2 align="center"><strong>Place Your Order</strong></h2>
 <hr>
 <br>
+<div class="container">
 <form align="center">
 <label>User name</label><br>
 <input type="text" name="name" placeholder="enter your name"><br><br>
@@ -51,5 +67,6 @@
     <textarea name="notes" rows="3" placeholder="Any special instructions?"></textarea><br><br>
     <button type="submit">Place Order</button>
 </form>
+</div>
 </body>
 </html> 
